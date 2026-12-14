@@ -23,8 +23,8 @@ export const PROJECT_CONFIG = {
    * Reemplaza `whatsappNumber` con el número oficial (código país 57 + 10 dígitos, sin + ni espacios).
    */
   contact: {
-    whatsappNumber: '573000000000', // <-- EDITAR: Número oficial de WhatsApp de El Recreo
-    whatsappDisplay: '+57 300 000 0000',
+    whatsappNumber: '573011122520',
+    whatsappDisplay: '+57 301 112 2520',
     email: 'ventas@elrecreocondominio.com', // <-- EDITAR: Correo oficial
     schedule: 'Lunes a Domingo · 8:00 a.m. – 6:00 p.m.',
     salesRoomAddress: 'Turbaco, Vía a Turbana, Bolívar, Colombia',
