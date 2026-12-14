@@ -15,43 +15,73 @@ import { PROJECT_CONFIG } from '../data/projectConfig';
 const GALLERY_ITEMS = [
   {
     src: '/images/porteria-recreo.jpg',
-    title: 'Portería Monumental RECREO',
+    title: 'Portería Principal El Recreo',
     category: 'Acceso',
-    desc: 'Entrada principal en piedra travertino y bronce con seguridad y senderos peatonales.',
+    desc: 'Acceso monumental con acabados contemporáneos, celosías en madera, garita de control y palmas.',
   },
   {
     src: '/images/bulevar-acceso.jpg',
-    title: 'Bulevar Principal Arborizado',
+    title: 'Bulevar con Ciclorruta y Pérgolas',
     category: 'Acceso',
-    desc: 'Amplia avenida rodeada de palmas que conecta la zona comercial con el condominio.',
+    desc: 'Vía principal arborizada con ciclorruta, sendero peatonal con pérgolas y zona comercial lateral.',
   },
   {
-    src: '/images/plaza-comercial.jpg',
-    title: 'Plaza y Locales Comerciales',
+    src: '/images/mall-el-recreo.jpg',
+    title: 'Mall El Recreo',
     category: 'Comercio',
-    desc: 'Comercio de conveniencia, cafés y servicios diarios integrados frente al condominio.',
+    desc: 'Centro comercial en la entrada del proyecto con locales de doble altura y parqueaderos.',
   },
   {
-    src: '/images/estacion-servicio.jpg',
-    title: 'Estación de Servicios y Comercio',
+    src: '/images/plazoleta-comercial.jpg',
+    title: 'Plazoleta Comercial y Terrazas',
     category: 'Comercio',
-    desc: 'Infraestructura de servicios moderna pensada para residentes y visitantes.',
+    desc: 'Zona de restaurantes, cafés al aire libre y estación de servicios integrada sobre la vía.',
   },
   {
-    src: '/images/pabellon-comercial.jpg',
-    title: 'Pabellón Arquitectónico de Entrada',
-    category: 'Comercio',
-    desc: 'Diseño icónico de bienvenida que da carácter y recordación al proyecto.',
+    src: '/images/zona-deportiva.jpg',
+    title: 'Zona Deportiva y Club Social',
+    category: 'Amenidades',
+    desc: 'Cancha de fútbol sintética, cancha de pádel, graderías, pérgolas sociales y área de piscina.',
   },
   {
     src: '/images/vista-aerea.jpg',
-    title: 'Vista Aérea Real · Turbaco',
+    title: 'Panorámica General del Proyecto',
     category: 'Terreno',
-    desc: 'Trazado real del proyecto sobre la Vía a Turbana junto al corredor urbano de Turbaco.',
+    desc: 'Vista aérea del frente comercial sobre la vía principal, portería y manzanas residenciales.',
+  },
+  {
+    src: '/images/porteria-detalle.jpg',
+    title: 'Garita y Alameda de Ingreso',
+    category: 'Acceso',
+    desc: 'Control de ingreso vehicular y peatonal conectado a la avenida interna rodeada de árboles.',
+  },
+  {
+    src: '/images/portal-acceso.jpg',
+    title: 'Portal de Acceso Iluminado',
+    category: 'Acceso',
+    desc: 'Pórtico de entrada con iluminación lineal LED, portón metálico y bahía de acceso.',
+  },
+  {
+    src: '/images/acceso-pabellon.jpg',
+    title: 'Pabellón de Bienvenida',
+    category: 'Acceso',
+    desc: 'Espacio acristalado de recepción y atención junto al ingreso principal del condominio.',
+  },
+  {
+    src: '/images/porteria-exterior.jpg',
+    title: 'Fachada Exterior sobre Vía',
+    category: 'Acceso',
+    desc: 'Frente arquitectónico iluminado con paisajismo tropical y bahía de estacionamiento.',
+  },
+  {
+    src: '/images/plaza-comercial.jpg',
+    title: 'Locales y Estación de Servicios',
+    category: 'Comercio',
+    desc: 'Vitrina comercial de conveniencia con amplios parqueaderos y estación de combustible.',
   },
 ];
 
-const CATEGORIES = ['Todos', 'Acceso', 'Comercio', 'Terreno'];
+const CATEGORIES = ['Todos', 'Acceso', 'Comercio', 'Amenidades', 'Terreno'];
 
 const PROXIMITY_POINTS = [
   { time: 'Acceso directo', place: 'Sobre la Vía a Turbana (carretera pavimentada)' },

@@ -13,6 +13,7 @@ import {
   Car,
   Compass,
   Sparkles,
+  Trophy,
   ArrowUpRight,
 } from 'lucide-react';
 import { PROJECT_CONFIG, buildWhatsAppUrl } from '../data/projectConfig';
@@ -65,17 +66,25 @@ const DIFFERENTIALS = [
     image: '/images/vista-aerea.jpg',
     highlights: ['Acceso directo a vía pavimentada', 'Trazado vial organizado', 'Entorno natural y fresco'],
   },
+  {
+    num: '04',
+    tag: 'Bienestar y Deporte',
+    title: 'Canchas deportivas, cancha de pádel y zona social',
+    desc: 'Espacios diseñados para disfrutar en familia sin salir del condominio: cancha de fútbol sintética, cancha de pádel, graderías, pérgolas sociales y área de piscina.',
+    image: '/images/zona-deportiva.jpg',
+    highlights: ['Cancha de pádel profesional', 'Cancha de fútbol sintética', 'Graderías y pérgolas sociales'],
+  },
 ];
 
 const AMENITIES = [
   { icon: ShieldCheck, title: 'Portería Monumental', desc: 'Acceso controlado y vigilancia.' },
   { icon: Store, title: 'Plaza Comercial', desc: 'Locales y conveniencia en entrada.' },
+  { icon: Trophy, title: 'Canchas Deportivas y Pádel', desc: 'Cancha sintética, pádel y graderías.' },
   { icon: Car, title: 'Vías Internas Amplias', desc: 'Circulación cómoda y señalizada.' },
   { icon: Trees, title: 'Zonas Verdes y Palma', desc: 'Paisajismo campestre caribeño.' },
   { icon: Sun, title: 'Clima Fresco de Turbaco', desc: 'Brisa natural lejos del ruido urbano.' },
   { icon: Waves, title: 'Espacios para tu Casa', desc: 'Lotes pensados para piscina y terraza.' },
   { icon: Compass, title: 'Conectividad Vial', desc: 'Sobre Vía a Turbana, cerca de Cartagena.' },
-  { icon: Sparkles, title: 'Alta Proyección', desc: 'Etapa inicial con precios de lanzamiento.' },
 ];
 
 function AnimatedStat({ target, prefix = '', suffix = '', label }) {

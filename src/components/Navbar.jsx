@@ -6,7 +6,6 @@ import { PROJECT_CONFIG, buildWhatsAppUrl } from '../data/projectConfig';
 const NAV_LINKS = [
   { label: 'Proyecto', href: '#proyecto' },
   { label: 'Infraestructura', href: '#infraestructura' },
-  { label: 'Simulador', href: '#simulador' },
   { label: 'Galería', href: '#galeria' },
   { label: 'Ubicación', href: '#ubicacion' },
 ];
@@ -153,6 +152,13 @@ export default function Navbar() {
                   {item.label}
                 </a>
               ))}
+              <a
+                href="#simulador"
+                onClick={() => setMobileOpen(false)}
+                className="sm:hidden px-4 py-3 rounded-2xl text-sm font-medium text-white/90 hover:bg-white/10 transition-colors"
+              >
+                Simulador
+              </a>
               <a
                 href="#contacto"
                 onClick={() => setMobileOpen(false)}
