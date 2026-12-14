@@ -73,9 +73,9 @@ export default function Hero() {
           className="absolute inset-0 z-0 will-change-transform"
         >
           <img
-            src="/images/porteria-recreo.jpg"
+            src="/images/render-porteria-principal.jpg"
             alt="Portería monumental de El Recreo Condominio en Turbaco, Vía a Turbana"
-            fetchPriority="high"
+            fetchpriority="high"
             decoding="async"
             className="w-full h-full object-cover object-center"
           />

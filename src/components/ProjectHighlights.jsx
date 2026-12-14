@@ -47,7 +47,7 @@ const DIFFERENTIALS = [
     tag: 'Acceso Monumental',
     title: 'Portería arquitectónica en travertino y bronce',
     desc: 'Una entrada imponente con control de acceso, senderos peatonales arborizados y paisajismo caribeño que transmite respaldo y exclusividad desde el primer segundo.',
-    image: '/images/porteria-recreo.jpg',
+    image: '/images/render-porteria-principal.jpg',
     highlights: ['Control de acceso y seguridad', 'Senderos peatonales amplios', 'Paisajismo tropical'],
   },
   {
@@ -55,7 +55,7 @@ const DIFFERENTIALS = [
     tag: 'Infraestructura Diferencial',
     title: 'Bulevar comercial y estación de servicios en la entrada',
     desc: 'A diferencia de loteos aislados, El Recreo integra una plaza comercial moderna con locales, cafés, pabellón de atención y servicios justo en el frente vial.',
-    image: '/images/plaza-comercial.jpg',
+    image: '/images/render-plaza-comercial.jpg',
     highlights: ['Locales y comercio de conveniencia', 'Estación de servicios integrada', 'Plusvalía acelerada'],
   },
   {
@@ -71,7 +71,7 @@ const DIFFERENTIALS = [
     tag: 'Bienestar y Deporte',
     title: 'Canchas deportivas, cancha de pádel y zona social',
     desc: 'Espacios diseñados para disfrutar en familia sin salir del condominio: cancha de fútbol sintética, cancha de pádel, graderías, pérgolas sociales y área de piscina.',
-    image: '/images/zona-deportiva.jpg',
+    image: '/images/render-zona-deportiva.jpg',
     highlights: ['Cancha de pádel profesional', 'Cancha de fútbol sintética', 'Graderías y pérgolas sociales'],
   },
 ];
