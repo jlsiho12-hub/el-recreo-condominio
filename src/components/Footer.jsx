@@ -19,6 +19,9 @@ export default function Footer({ onOpenLegal }) {
                 <img
                   src="/images/logo-el-recreo.png"
                   alt="Logo El Recreo Condominio"
+                  width={1024}
+                  height={660}
+                  loading="lazy"
                   className="h-11 w-auto object-contain"
                 />
               </div>
@@ -129,6 +132,9 @@ export default function Footer({ onOpenLegal }) {
                 <img
                   src={PROJECT_CONFIG.developer.logo}
                   alt="Logo JK Soluciones Digitales"
+                  width={1024}
+                  height={392}
+                  loading="lazy"
                   className="h-5 w-auto object-contain"
                 />
               </span>

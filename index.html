@@ -66,7 +66,14 @@
     <link rel="icon" type="image/png" href="/images/logo-el-recreo.png" />
     <link rel="apple-touch-icon" href="/images/logo-el-recreo.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <link rel="preload" as="image" href="/images/render-porteria-principal.jpg" fetchpriority="high" />
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      imagesrcset="/images/render-porteria-principal-480.avif 480w, /images/render-porteria-principal-1280.avif 1280w, /images/render-porteria-principal-2400.avif 2400w"
+      imagesizes="100vw"
+      fetchpriority="high"
+    />
 
     <!-- Google Fonts: Playfair Display (Editorial Serif estilo Terra Área) + Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />

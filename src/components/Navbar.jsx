@@ -59,6 +59,8 @@ export default function Navbar() {
             <img
               src="/images/logo-el-recreo.png"
               alt="Logo El Recreo Condominio"
+              width={1024}
+              height={660}
               className="h-9 sm:h-10 w-auto object-contain"
             />
             <div className="hidden xs:block sm:block border-l border-beige-300/70 pl-3 leading-none">

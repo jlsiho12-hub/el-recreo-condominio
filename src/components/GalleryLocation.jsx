@@ -11,6 +11,7 @@ import {
   ExternalLink,
 } from 'lucide-react';
 import { PROJECT_CONFIG } from '../data/projectConfig';
+import ResponsiveImage from './ResponsiveImage';
 
 const GALLERY_ITEMS = [
   {
@@ -170,10 +171,13 @@ export default function GalleryLocation() {
                   onClick={() => setLightboxIndex(idx)}
                   className="group relative text-left rounded-3xl overflow-hidden aspect-[4/3] bg-palm-950 shadow-luxury focus:outline-none focus:ring-2 focus:ring-bronze-500"
                 >
-                  <img
+                  <ResponsiveImage
                     src={item.src}
                     alt={item.title}
-                    loading="lazy"
+                    width={1280}
+                    height={item.src.includes('vista-aerea') ? 714 : 720}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    lazy={true}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-palm-950/85 via-palm-950/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity" />
@@ -230,14 +234,32 @@ export default function GalleryLocation() {
                 onClick={(e) => e.stopPropagation()}
                 className="max-w-5xl w-full flex flex-col items-center"
               >
-                <motion.img
-                  key={visibleItems[lightboxIndex].src}
-                  initial={{ opacity: 0, scale: 0.97 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  src={visibleItems[lightboxIndex].src}
-                  alt={visibleItems[lightboxIndex].title}
-                  className="max-h-[75vh] w-auto rounded-2xl object-contain shadow-2xl border border-white/15"
-                />
+                {(() => {
+                  const activeItem = visibleItems[lightboxIndex];
+                  const base = activeItem.src.replace(/\.(jpg|jpeg|png|avif|webp)$/i, '');
+                  return (
+                    <picture className="flex justify-center w-full">
+                      <source
+                        type="image/avif"
+                        srcSet={`${base}-480.avif 480w, ${base}-1280.avif 1280w, ${base}-2400.avif 2400w`}
+                        sizes="(max-width: 1024px) 95vw, 1024px"
+                      />
+                      <motion.img
+                        key={activeItem.src}
+                        initial={{ opacity: 0, scale: 0.97 }}
+                        animate={{ opacity: 1, scale: 1 }}
+                        src={`${base}-1280.jpg`}
+                        srcSet={`${base}-480.jpg 480w, ${base}-1280.jpg 1280w, ${base}-2400.jpg 2400w`}
+                        sizes="(max-width: 1024px) 95vw, 1024px"
+                        width={1280}
+                        height={activeItem.src.includes('vista-aerea') ? 714 : 720}
+                        loading="lazy"
+                        alt={activeItem.title}
+                        className="max-h-[75vh] w-auto rounded-2xl object-contain shadow-2xl border border-white/15"
+                      />
+                    </picture>
+                  );
+                })()}
                 <div className="text-center text-white mt-4 max-w-xl">
                   <h3 className="font-serif text-2xl font-semibold">
                     {visibleItems[lightboxIndex].title}

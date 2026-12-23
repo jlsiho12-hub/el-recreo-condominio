@@ -17,6 +17,7 @@ import {
   ArrowUpRight,
 } from 'lucide-react';
 import { PROJECT_CONFIG, buildWhatsAppUrl } from '../data/projectConfig';
+import ResponsiveImage from './ResponsiveImage';
 
 const OFFICIAL_PILLARS = [
   {
@@ -243,10 +244,13 @@ export default function ProjectHighlights() {
                   {/* Image Card */}
                   <div className={`lg:col-span-7 ${reversed ? 'lg:order-2' : ''}`}>
                     <div className="group relative rounded-3xl overflow-hidden border border-white/15 shadow-glass aspect-[16/10]">
-                      <img
+                      <ResponsiveImage
                         src={item.image}
                         alt={item.title}
-                        loading="lazy"
+                        width={1280}
+                        height={item.image.includes('vista-aerea') ? 714 : 720}
+                        sizes="(max-width: 1024px) 100vw, 58vw"
+                        lazy={true}
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-palm-950/60 via-transparent to-transparent" />

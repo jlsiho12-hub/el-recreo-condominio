@@ -1,5 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import ResponsiveImage from './ResponsiveImage';
 import {
   MapPin,
   Calculator,
@@ -72,10 +73,14 @@ export default function Hero() {
           style={{ y: bgY, scale: bgScale }}
           className="absolute inset-0 z-0 will-change-transform"
         >
-          <img
+          <ResponsiveImage
             src="/images/render-porteria-principal.jpg"
             alt="Portería monumental de El Recreo Condominio en Turbaco, Vía a Turbana"
-            fetchpriority="high"
+            width={1280}
+            height={720}
+            sizes="100vw"
+            lazy={false}
+            fetchPriority="high"
             decoding="async"
             className="w-full h-full object-cover object-center"
           />
