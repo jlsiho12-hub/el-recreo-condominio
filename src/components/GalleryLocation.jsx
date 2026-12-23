@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { PROJECT_CONFIG } from '../data/projectConfig';
 import ResponsiveImage from './ResponsiveImage';
+import ElRecreoMap from './ElRecreoMap';
 
 const GALLERY_ITEMS = [
   {
@@ -287,10 +288,10 @@ export default function GalleryLocation() {
       </section>
 
       {/* LOCATION & INTERACTIVE MAP SECTION */}
-      <section id="ubicacion" className="py-20 sm:py-28 bg-sand-100/75 border-y border-sand-200">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-5">
+      <section id="ubicacion" className="pt-20 sm:pt-28 pb-0 bg-sand-100/75 border-y border-sand-200">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 pb-12">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+            <div className="lg:col-span-6">
               <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.26em] text-bronze-600 mb-3">
                 <MapPin size={14} />
                 Ubicación Estratégica
@@ -304,21 +305,6 @@ export default function GalleryLocation() {
                 metropolitana de Cartagena: aire fresco, naturaleza y conexión vial inmediata.
               </p>
 
-              <div className="mt-7 space-y-3">
-                {PROXIMITY_POINTS.map((pt) => (
-                  <div
-                    key={pt.place}
-                    className="flex items-center gap-3.5 rounded-2xl bg-white p-3.5 border border-sand-200 shadow-sm"
-                  >
-                    <div className="px-3 py-1.5 rounded-xl bg-palm-900 text-bronze-300 text-xs font-bold shrink-0 inline-flex items-center gap-1.5">
-                      <Clock size={13} />
-                      <span>{pt.time}</span>
-                    </div>
-                    <p className="text-xs sm:text-sm font-medium text-palm-900">{pt.place}</p>
-                  </div>
-                ))}
-              </div>
-
               <a
                 href={PROJECT_CONFIG.contact.mapsUrl}
                 target="_blank"
@@ -326,25 +312,30 @@ export default function GalleryLocation() {
                 className="mt-7 inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-palm-900 text-white text-sm font-semibold hover:bg-palm-800 transition-colors shadow-md"
               >
                 <Navigation size={16} className="text-bronze-300" />
-                <span>Abrir ubicación en Google Maps</span>
+                <span>Cómo llegar en Google Maps</span>
                 <ExternalLink size={14} />
               </a>
             </div>
 
-            <div className="lg:col-span-7">
-              <div className="rounded-3xl overflow-hidden border border-sand-300 shadow-luxury bg-white p-2">
-                <iframe
-                  title="Mapa de ubicación El Recreo Condominio - Turbaco, Vía a Turbana"
-                  src={PROJECT_CONFIG.contact.mapsEmbedUrl}
-                  className="w-full h-[380px] sm:h-[440px] rounded-2xl border-0"
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  allowFullScreen
-                />
-              </div>
+            <div className="lg:col-span-6 space-y-3">
+              {PROXIMITY_POINTS.map((pt) => (
+                <div
+                  key={pt.place}
+                  className="flex items-center gap-3.5 rounded-2xl bg-white p-3.5 border border-sand-200 shadow-sm"
+                >
+                  <div className="px-3 py-1.5 rounded-xl bg-palm-900 text-bronze-300 text-xs font-bold shrink-0 inline-flex items-center gap-1.5">
+                    <Clock size={13} />
+                    <span>{pt.time}</span>
+                  </div>
+                  <p className="text-xs sm:text-sm font-medium text-palm-900">{pt.place}</p>
+                </div>
+              ))}
             </div>
           </div>
         </div>
+
+        {/* Full-width MapLibre + OpenFreeMap custom brand map */}
+        <ElRecreoMap />
       </section>
     </>
   );

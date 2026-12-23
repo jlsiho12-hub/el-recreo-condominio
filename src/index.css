@@ -82,3 +82,60 @@ input[type='range'].bronze-slider::-moz-range-thumb {
   box-shadow: 0 4px 14px rgba(123, 88, 50, 0.42);
   cursor: pointer;
 }
+
+/* MapLibre marker drop with realistic bounce + custom popup styling */
+@keyframes markerDropBounce {
+  0% {
+    opacity: 0;
+    transform: translateY(-90px) scale(0.85);
+  }
+  55% {
+    opacity: 1;
+    transform: translateY(6px) scale(1.04);
+  }
+  72% {
+    transform: translateY(-14px) scale(0.98);
+  }
+  86% {
+    transform: translateY(3px) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.el-recreo-marker-bounce {
+  animation: markerDropBounce 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.el-recreo-popup .maplibregl-popup-content {
+  padding: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(198, 189, 143, 0.55);
+  box-shadow: 0 22px 50px rgba(24, 20, 15, 0.24);
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  background: #ffffff;
+}
+
+.el-recreo-popup .maplibregl-popup-tip {
+  border-top-color: #ffffff;
+}
+
+.el-recreo-popup .maplibregl-popup-close-button {
+  width: 28px;
+  height: 28px;
+  top: 8px;
+  right: 8px;
+  border-radius: 9999px;
+  background: rgba(24, 20, 15, 0.65);
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 28px;
+  text-align: center;
+}
+
+.el-recreo-popup .maplibregl-popup-close-button:hover {
+  background: #7B5832;
+}
